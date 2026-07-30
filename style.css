@@ -1,0 +1,1079 @@
+/* ==========================================================
+   OUR STORY
+   Retro Love Presentation
+   ========================================================== */
+
+/* -------------------------
+   RESET
+-------------------------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Quicksand",sans-serif;
+
+    background:#070B18;
+
+    color:#ffffff;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+
+
+/* -------------------------
+   COLORS
+-------------------------- */
+
+:root{
+
+    --bg:#070B18;
+
+    --bg2:#101B3C;
+
+    --primary:#6B63FF;
+
+    --secondary:#73C8FF;
+
+    --pink:#FF72B6;
+
+    --white:#ffffff;
+
+    --glass:rgba(255,255,255,.08);
+
+}
+
+
+
+/* -------------------------
+   TITLES
+-------------------------- */
+
+h1,
+h2,
+h3{
+
+    font-family:"Press Start 2P",cursive;
+
+    line-height:1.6;
+
+}
+
+p{
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+
+
+/* -------------------------
+   SECTIONS
+-------------------------- */
+
+.section{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:70px 30px;
+
+    position:relative;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+
+
+/* -------------------------
+   CONTENT
+-------------------------- */
+
+.content{
+
+    width:min(100%,1000px);
+
+    text-align:center;
+
+    z-index:20;
+
+}
+
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero{
+
+    overflow:hidden;
+
+}
+
+.hero-image{
+
+    position:absolute;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    filter:
+        brightness(.45)
+        saturate(1.1);
+
+}
+
+
+
+.hero-overlay{
+
+    position:relative;
+
+    z-index:10;
+
+    text-align:center;
+
+}
+
+
+
+.hero h1{
+
+    font-size:clamp(2rem,5vw,4rem);
+
+    color:white;
+
+    text-shadow:
+
+        0 0 20px #6B63FF,
+
+        0 0 50px #6B63FF;
+
+}
+
+
+
+.date{
+
+    margin-top:30px;
+
+    letter-spacing:4px;
+
+    color:#73C8FF;
+
+}
+
+
+
+.subtitle{
+
+    margin-top:35px;
+
+    color:white;
+
+    opacity:.9;
+
+    font-size:1.2rem;
+
+}
+
+
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.pixel-button,
+.next-button,
+.spotify-button{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:45px;
+
+    padding:18px 36px;
+
+    border:3px solid #6B63FF;
+
+    border-radius:12px;
+
+    background:rgba(0,0,0,.35);
+
+    color:white;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    font-family:"Press Start 2P";
+
+    font-size:.8rem;
+
+}
+
+
+
+.pixel-button:hover,
+.next-button:hover,
+.spotify-button:hover{
+
+    background:#6B63FF;
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+        0 0 25px #6B63FF;
+
+}
+
+
+
+/* ==========================================================
+   STARS
+========================================================== */
+
+.stars{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background-image:
+
+        radial-gradient(white 1px,transparent 1px),
+
+        radial-gradient(#73C8FF 1px,transparent 1px),
+
+        radial-gradient(#FF72B6 1px,transparent 1px);
+
+    background-size:
+
+        130px 130px,
+
+        190px 190px,
+
+        250px 250px;
+
+    animation:
+
+        starsMove 80s linear infinite;
+
+    opacity:.45;
+
+    z-index:0;
+
+}
+
+@keyframes starsMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-600px);
+
+    }
+
+}
+
+
+
+/* ==========================================================
+   CRT
+========================================================== */
+
+.scanlines{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background:
+
+        repeating-linear-gradient(
+
+            transparent 0px,
+
+            transparent 3px,
+
+            rgba(255,255,255,.04) 4px
+
+        );
+
+    opacity:.25;
+
+    z-index:999;
+
+}
+
+
+
+.crt{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background:
+
+        radial-gradient(circle,
+        transparent 65%,
+        rgba(0,0,0,.35));
+
+    mix-blend-mode:multiply;
+
+    z-index:998;
+
+}
+
+
+
+/* ==========================================================
+   INTRO
+========================================================== */
+
+#intro h2{
+
+    margin-bottom:60px;
+
+}
+
+
+
+.typewriter{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+
+
+.typewriter p{
+
+    margin-bottom:25px;
+
+    font-size:1.2rem;
+
+}/* ==========================================================
+   GALLERY
+========================================================== */
+
+.section-description{
+
+    max-width:700px;
+
+    margin:30px auto 60px;
+
+    opacity:.85;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:40px;
+
+}
+
+
+
+/* -------------------------
+   POLAROID
+-------------------------- */
+
+.photo-card{
+
+    background:white;
+
+    color:#222;
+
+    padding:15px 15px 55px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    box-shadow:
+
+        0 15px 35px rgba(0,0,0,.45);
+
+    transition:.35s;
+
+    transform:rotate(-2deg);
+
+    position:relative;
+
+}
+
+.photo-card:nth-child(even){
+
+    transform:rotate(2deg);
+
+}
+
+.photo-card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+    box-shadow:
+
+        0 20px 45px rgba(0,0,0,.55);
+
+}
+
+
+
+.photo-card img{
+
+    width:100%;
+
+    aspect-ratio:4/5;
+
+    object-fit:cover;
+
+    border-radius:4px;
+
+    display:block;
+
+}
+
+
+
+.photo-card figcaption{
+
+    margin-top:18px;
+
+    text-align:center;
+
+}
+
+
+
+.photo-card strong{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:1.1rem;
+
+    color:#333;
+
+}
+
+
+
+.photo-card span{
+
+    color:#555;
+
+    font-size:.95rem;
+
+}
+
+
+
+/* ==========================================================
+   LIGHTBOX
+========================================================== */
+
+.lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.92);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.4s;
+
+    z-index:3000;
+
+}
+
+
+
+.lightbox.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+
+
+.lightbox img{
+
+    width:min(92%,900px);
+
+    max-height:90vh;
+
+    object-fit:contain;
+
+    border-radius:12px;
+
+    box-shadow:
+
+        0 0 45px rgba(115,200,255,.5);
+
+}
+
+
+
+#closeLightbox{
+
+    position:absolute;
+
+    top:35px;
+
+    right:45px;
+
+    font-size:2.4rem;
+
+    cursor:pointer;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+
+
+#closeLightbox:hover{
+
+    transform:scale(1.2);
+
+}
+
+
+
+/* ==========================================================
+   SONG
+========================================================== */
+
+.song-content{
+
+    text-align:center;
+
+}
+
+
+
+.vinyl-container{
+
+    margin:60px auto;
+
+}
+
+
+
+.vinyl{
+
+    width:260px;
+
+    height:260px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    position:relative;
+
+    animation:spin 12s linear infinite;
+
+    background:
+
+        radial-gradient(circle,#222 0%,#000 60%,#111 100%);
+
+    box-shadow:
+
+        0 0 35px rgba(115,200,255,.25);
+
+}
+
+
+
+.vinyl::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:18px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(255,255,255,.08);
+
+}
+
+
+
+.vinyl::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:40px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(255,255,255,.06);
+
+}
+
+
+
+.vinyl-center{
+
+    width:55px;
+
+    height:55px;
+
+    background:#FF72B6;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    box-shadow:
+
+        0 0 20px rgba(255,114,182,.5);
+
+}
+
+
+
+.song-text{
+
+    margin-bottom:25px;
+
+    font-size:1.2rem;
+
+}
+
+
+
+.lyrics{
+
+    max-width:650px;
+
+    margin:40px auto;
+
+    font-style:italic;
+
+    color:#73C8FF;
+
+    line-height:1.8;
+
+}
+
+
+
+/* ==========================================================
+   VINYL ANIMATION
+========================================================== */
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}/* ==========================================================
+   LETTER
+========================================================== */
+
+.letter{
+
+    max-width:850px;
+
+    margin:60px auto;
+
+    padding:50px;
+
+    background:#f8f2de;
+
+    color:#2f2f2f;
+
+    border-radius:12px;
+
+    box-shadow:
+
+        0 20px 60px rgba(0,0,0,.45);
+
+    text-align:left;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.letter::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        repeating-linear-gradient(
+
+            transparent 0px,
+
+            transparent 27px,
+
+            rgba(0,0,0,.03) 28px
+
+        );
+
+    pointer-events:none;
+
+}
+
+.letter p{
+
+    margin-bottom:22px;
+
+    font-size:1.12rem;
+
+    line-height:2;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.letter h2,
+.letter h3{
+
+    text-align:center;
+
+    color:#6B63FF;
+
+    margin-top:35px;
+
+}
+
+
+
+/* ==========================================================
+   FINAL PAGE
+========================================================== */
+
+.final-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.final-content h1{
+
+    margin-bottom:40px;
+
+    color:#73C8FF;
+
+    text-shadow:
+
+        0 0 20px rgba(115,200,255,.7);
+
+}
+
+.final-content p{
+
+    margin:12px 0;
+
+    font-size:1.3rem;
+
+}
+
+.heart{
+
+    font-size:5rem;
+
+    margin:45px 0;
+
+    animation:heartbeat 1.8s infinite;
+
+}
+
+
+
+/* ==========================================================
+   HEART ANIMATION
+========================================================== */
+
+@keyframes heartbeat{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    20%{
+
+        transform:scale(1.15);
+
+    }
+
+    40%{
+
+        transform:scale(.95);
+
+    }
+
+    60%{
+
+        transform:scale(1.12);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/* ==========================================================
+   FADE ANIMATION
+========================================================== */
+
+.fade-in{
+
+    animation:fade .8s ease forwards;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:900px){
+
+.hero h1{
+
+    font-size:2rem;
+
+}
+
+.gallery-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.vinyl{
+
+    width:200px;
+
+    height:200px;
+
+}
+
+.letter{
+
+    padding:30px;
+
+}
+
+}
+
+
+
+@media(max-width:600px){
+
+body{
+
+    font-size:15px;
+
+}
+
+.section{
+
+    padding:40px 20px;
+
+}
+
+.hero h1{
+
+    font-size:1.5rem;
+
+}
+
+.subtitle{
+
+    font-size:1rem;
+
+}
+
+.pixel-button,
+.next-button,
+.spotify-button{
+
+    width:100%;
+
+    padding:16px;
+
+    font-size:.72rem;
+
+}
+
+.photo-card{
+
+    transform:none;
+
+}
+
+.photo-card:hover{
+
+    transform:scale(1.02);
+
+}
+
+.letter{
+
+    padding:22px;
+
+}
+
+.letter p{
+
+    font-size:1rem;
+
+}
+
+.final-content p{
+
+    font-size:1.05rem;
+
+}
+
+.heart{
+
+    font-size:4rem;
+
+}
+
+}
